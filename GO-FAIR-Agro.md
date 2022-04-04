@@ -1,4 +1,4 @@
-# A Rede GO-FAIR Agro Brasil é uma rede de implementação temática que se propõe a fortalecer a disseminação dos princípios FAIR no campo das ciências agrárias.
+# **A Rede GO-FAIR Agro Brasil é uma rede de implementação temática que se propõe a fortalecer a disseminação dos princípios FAIR no campo das ciências agrárias.**
 
 ## GO-FAIR é uma iniciativa global que promove a implantação dos princípios FAIR nas ações de governança e de gestão de dados e de objetos digitais, a fim de torná-los localizáveis, acessíveis, interoperáveis e reutilizáveis (do inglês FAIR - Findable, Accessible, Interoperable, Reusable).
 O Escritório de Apoio de Coordenação GO-FAIR Brasil é um dos escritórios regionais de apoio e coordenação da rede GO-FAIR e tem a responsabilidade de difundir, apoiar e coordenar as atividades relacionadas à adoção da estratégia de implementação dos princípios FAIR definida pela iniciativa GO-FAIR em todo o território brasileiro.
